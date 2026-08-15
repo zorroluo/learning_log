@@ -26,7 +26,8 @@ SECRET_KEY = 'django-insecure-y*xf89#kw(#(@5a%*@abaaffp*#q-wc7++#a4-o8d0tlv%4xs1
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['learning-log-app-j8ku.onrender.com', 'localhost', '127.0.0.1']
+
 
 
 # Application definition
