@@ -40,6 +40,10 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+
+    # 第三方应用
+    'django_bootstrap5',  # 👈 必须添加这一行！
+
     # 自定义 App
     'learning_logs',
     'accounts',
